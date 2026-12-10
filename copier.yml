@@ -1,0 +1,16 @@
+_answers_relpath: ".copier-answers.yml"
+# Setting _exclude replaces copier's own defaults, so they are listed here again.
+_exclude:
+  - copier.yml
+  - copier.yaml
+  - "~*"
+  - "*.py[co]"
+  - __pycache__
+  - .git
+  - .github
+  - .svn
+  - .DS_Store
+  - .idea
+  - .ruff_cache
+  - venv
+  - docs/screenshots
